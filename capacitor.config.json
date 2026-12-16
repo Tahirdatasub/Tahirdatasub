@@ -1,0 +1,17 @@
+
+{
+  "appId": "com.tahirdata.sub",
+  "appName": "TAHIRDATASUB",
+  "webDir": "www",
+  "server": {
+    "url": "https://tahirdatasub.com.ng",
+    "cleartext": false,
+    "allowNavigation": [
+      "tahirdatasub.com.ng",
+      "www.tahirdatasub.com.ng"
+    ]
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
