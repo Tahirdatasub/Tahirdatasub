@@ -17,7 +17,6 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -25,16 +24,21 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
 
       - name: Install dependencies
         run: npm install
 
-      - name: Generate Android app icons
-        run: npx capacitor-assets generate --android
+      - name: Prepare TR logo
+        run: |
+          mkdir -p assets
+          cp resources/icon.png assets/icon.png
 
       - name: Add Android platform
         run: npx cap add android
+
+      - name: Generate Android app icons
+        run: npx capacitor-assets generate --android
 
       - name: Sync Capacitor
         run: npx cap sync android
