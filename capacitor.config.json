@@ -1,7 +1,7 @@
 
 {
   "appId": "com.tahirdata.sub",
-  "appName": "TAHIRDATASUB",
+  "appName": "TahirdataSub"
   "webDir": "www",
   "server": {
     "url": "https://tahirdatasub.com.ng",
