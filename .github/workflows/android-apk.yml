@@ -28,7 +28,12 @@ jobs:
 
       - name: Install dependencies
         run: npm install
-
+      - name: Check Capacitor configuration
+        run: |
+          pwd
+          ls -la
+          cat capacitor.config.json
+          node -e "const c=require('./capacitor.config.json'); console.log('APP ID:', c.appId)"
       - name: Prepare TR logo
         run: |
           mkdir -p assets
